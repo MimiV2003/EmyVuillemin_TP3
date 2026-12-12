@@ -231,3 +231,4 @@ class RandomAnimationGenerator(QWidget):
         #Button
         self.button = QPushButton("Generate")
         self.layout.addWidget(self.button)
+# correction
